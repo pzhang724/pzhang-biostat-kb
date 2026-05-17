@@ -1,16 +1,16 @@
 ---
 title: "Wiki Index"
 type: meta
-updated: 2026-04-30
-total_sources: 42
-total_pages: 81
+updated: 2026-05-17
+total_sources: 43
+total_pages: 83
 ---
 
 # Wiki Index
 
 Master catalog of all pages in this knowledge base. Updated on every ingest.
 
-**Quick stats**: 42 sources ingested · 81 wiki pages · last updated 2026-04-30
+**Quick stats**: 43 sources ingested · 83 wiki pages · last updated 2026-05-17
 
 **Navigation tip**: Read this file first when answering a query. Find relevant pages, then drill in.
 
@@ -55,6 +55,7 @@ Source summary pages — one per raw document ingested.
 
 ### Regulatory Submissions
 - [[Introduction — R Submissions Working Group]] — R Consortium WG homepage; 7 pilots (Pilots 6 & 7 launched 2026); mission of demonstrating R-based FDA submissions (1 source)
+- [[R Consortium Pilot 7 — Synthetic Data]] — R Consortium Pilot 7 GitHub repository; demonstrates synthetic CDISC-compliant clinical data generation in R for privacy-preserving regulatory data sharing (1 source)
 - [[Study Data for Submission to CDER and CBER (FDA)]] — FDA CDER/CBER submission page; Technical Rejection Criteria; required standards (SDTMIG, ADaMIG, SEND, define.xml); Dataset-JSON acceptability (1 source)
 - [[Paradigm Health — FDA Real-Time Review Collaboration (2026)]] — April 28, 2026 press release; Paradigm Health + FDA AI platform for real-time continuous regulatory review; partners: Amgen, AstraZeneca, MD Anderson, UPenn (1 source)
 - [[r4sub — Ready for Submission]] — {r4sub} R meta-package; SCI scoring (Submission Compliance Index); FMEA risk assessment; traceability engine; submission readiness checklist (1 source)
@@ -91,6 +92,7 @@ Statistical concepts, methods, estimands, and analytical frameworks.
 - [[Analysis Results Data]] — CDISC ARS / ARDM standard for machine-readable analysis results; six ARDM principles; {cards} implementation; four-table data model; OMOP as benchmark (3 sources)
 - [[Dataset-JSON]] — CDISC JSON-based transport format for SDTM/ADaM datasets; modern replacement for SAS XPT; supported by FDA (April 2025 Federal Register); used in R Consortium Pilot 5 (2 sources)
 - [[GxP Validation]] — regulatory Good Practice validation framework for clinical software: GAMP 5 category system, SDLC requirements, 21 CFR Part 11, risk-based approach (3 sources)
+- [[Synthetic Data in Clinical Trials]] — generating privacy-preserving synthetic datasets that mimic real clinical trial data; generation methods (CART/synthpop, parametric, GAN); utility and disclosure risk metrics; CDISC conformance; regulatory use cases (1 source)
 - [[IND Safety Reporting]] — FDA framework for expedited adverse event reporting during IND studies: 7-day/15-day reports, causality assessment, aggregate safety review under 21 CFR 312.32 (1 source)
 - [[Group Sequential Design]] — adaptive trial design with pre-specified interim analyses; alpha-spending functions (O'Brien-Fleming, Pocock, Kim-DeMets) control familywise error rate; applied to survival and binary endpoints (1 source)
 - [[Shiny App Testing]] — three-tier testing taxonomy for R Shiny applications: unit tests, server function tests, and snapshot/E2E tests via shinytest2; GxP evidence layers; robust test patterns (3 sources)
@@ -132,7 +134,7 @@ People, R packages, software tools, datasets, and organizations.
 - [[CAMIS Working Group]] — PHUSE/PSI/ASA/IASCT cross-industry initiative comparing 66+ statistical method implementations across R, SAS, and Python to explain regulatory-relevant discrepancies (2 sources)
 - [[openstatsware]] — ASA BIOP and PSI/EFSPI statistical software engineering working group; produces GSWEP4R workshops, openpharma packages, HTA-R workstream (1 source)
 - [[R Validation Hub]] — cross-industry pharmaR collaboration providing `{riskmetric}`, `{riskassessment}`, and a white paper on risk-based R package validation for regulated environments (1 source)
-- [[R Consortium Submissions Working Group]] — working group demonstrating R-based FDA submissions via public Pilots 1–7; Pilot 5 uses Dataset-JSON; Pilots 6 & 7 launched 2026 (2 sources)
+- [[R Consortium Submissions Working Group]] — working group demonstrating R-based FDA submissions via public Pilots 1–7; Pilot 5 uses Dataset-JSON; Pilot 7 (2026) focuses on synthetic clinical data; Pilots 6 & 7 launched 2026 (3 sources)
 
 ---
 
